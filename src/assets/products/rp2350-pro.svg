@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <pattern id="g2" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#27272A" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="#0D0D10"/>
+  <rect width="480" height="360" fill="url(#g2)" opacity="0.6"/>
+  <ellipse cx="240" cy="175" rx="180" ry="120" fill="url(#glow2)"/>
+  <!-- Long Pico-style PCB -->
+  <rect x="84" y="114" width="312" height="124" rx="8" fill="#18181B" stroke="#F97316" stroke-width="1.8" stroke-opacity="0.7"/>
+  <!-- Castellated pads -->
+  <g fill="#F59E0B">
+    <rect x="116" y="109" width="8" height="10" rx="2"/><rect x="134" y="109" width="8" height="10" rx="2"/>
+    <rect x="152" y="109" width="8" height="10" rx="2"/><rect x="170" y="109" width="8" height="10" rx="2"/>
+    <rect x="188" y="109" width="8" height="10" rx="2"/><rect x="206" y="109" width="8" height="10" rx="2"/>
+    <rect x="224" y="109" width="8" height="10" rx="2"/><rect x="242" y="109" width="8" height="10" rx="2"/>
+    <rect x="260" y="109" width="8" height="10" rx="2"/><rect x="278" y="109" width="8" height="10" rx="2"/>
+    <rect x="296" y="109" width="8" height="10" rx="2"/><rect x="314" y="109" width="8" height="10" rx="2"/>
+    <rect x="332" y="109" width="8" height="10" rx="2"/><rect x="350" y="109" width="8" height="10" rx="2"/>
+    <rect x="116" y="233" width="8" height="10" rx="2"/><rect x="134" y="233" width="8" height="10" rx="2"/>
+    <rect x="152" y="233" width="8" height="10" rx="2"/><rect x="170" y="233" width="8" height="10" rx="2"/>
+    <rect x="188" y="233" width="8" height="10" rx="2"/><rect x="206" y="233" width="8" height="10" rx="2"/>
+    <rect x="224" y="233" width="8" height="10" rx="2"/><rect x="242" y="233" width="8" height="10" rx="2"/>
+    <rect x="260" y="233" width="8" height="10" rx="2"/><rect x="278" y="233" width="8" height="10" rx="2"/>
+    <rect x="296" y="233" width="8" height="10" rx="2"/><rect x="314" y="233" width="8" height="10" rx="2"/>
+    <rect x="332" y="233" width="8" height="10" rx="2"/><rect x="350" y="233" width="8" height="10" rx="2"/>
+  </g>
+  <!-- USB-C -->
+  <rect x="68" y="156" width="26" height="40" rx="4" fill="#52525B" stroke="#A1A1AA" stroke-width="1.5"/>
+  <!-- Traces -->
+  <g fill="none" stroke="#52525B" stroke-width="1.4">
+    <path d="M94 176h106"/><path d="M276 164h46v-26"/><path d="M276 188h46v26"/>
+    <path d="M220 140v-14"/><path d="M240 140v-14"/><path d="M260 140v-14"/>
+  </g>
+  <!-- RP2350 QFN Chip -->
+  <rect x="204" y="140" width="72" height="72" rx="4" fill="#09090B" stroke="#71717A" stroke-width="1.5"/>
+  <rect x="212" y="148" width="56" height="56" rx="2" fill="#18181B"/>
+  <circle cx="218" cy="154" r="2.5" fill="#F97316"/>
+  <text x="240" y="176" text-anchor="middle" fill="#FAFAFA" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" font-weight="700">RP2350</text>
+  <text x="240" y="191" text-anchor="middle" fill="#F97316" font-family="ui-monospace,SFMono-Regular,monospace" font-size="8">ARM / RISC-V</text>
+  <!-- Flash IC & Regulator -->
+  <rect x="322" y="152" width="38" height="28" rx="3" fill="#27272A" stroke="#52525B"/>
+  <rect x="130" y="138" width="36" height="24" rx="3" fill="#27272A" stroke="#52525B"/>
+  <circle cx="148" cy="150" r="6" fill="#F97316"/>
+  <!-- Debug Header -->
+  <g fill="#E4E4E7">
+    <circle cx="378" cy="160" r="3"/><circle cx="378" cy="176" r="3"/><circle cx="378" cy="192" r="3"/>
+  </g>
+  <rect x="122" y="194" width="16" height="10" rx="2" fill="#22C55E"/>
+  <rect x="148" y="194" width="16" height="10" rx="2" fill="#F97316"/>
+  <text x="240" y="316" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" letter-spacing="2">150MHZ · 16MB FLASH · 3× PIO</text>
+</svg>

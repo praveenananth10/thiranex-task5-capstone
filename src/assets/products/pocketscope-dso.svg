@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <pattern id="g5" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#27272A" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="glow5" cx="45%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="#0B0B0E"/>
+  <rect width="480" height="360" fill="url(#g5)" opacity="0.6"/>
+  <ellipse cx="220" cy="175" rx="190" ry="125" fill="url(#glow5)"/>
+  <!-- Oscilloscope Body -->
+  <rect x="76" y="82" width="328" height="190" rx="16" fill="#1C1C21" stroke="#52525B" stroke-width="2"/>
+  <!-- Screen bezel -->
+  <rect x="94" y="100" width="212" height="154" rx="10" fill="#09090B" stroke="#3F3F46" stroke-width="1.5"/>
+  <!-- Graticule -->
+  <g stroke="#27272A" stroke-width="0.8">
+    <path d="M136 108v138M178 108v138M220 108v138M262 108v138"/>
+    <path d="M102 138h196M102 177h196M102 216h196"/>
+  </g>
+  <!-- Sine waveforms -->
+  <path d="M102 177 C118 122, 146 122, 162 177 S206 232, 222 177 S266 122, 298 177" fill="none" stroke="#F97316" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M102 198 C126 164, 150 164, 174 198 S222 232, 246 198 S274 164, 298 198" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
+  <text x="108" y="122" fill="#F97316" font-family="ui-monospace,SFMono-Regular,monospace" font-size="9">CH1 1.00V</text>
+  <text x="180" y="122" fill="#38BDF8" font-family="ui-monospace,SFMono-Regular,monospace" font-size="9">CH2 500mV</text>
+  <text x="252" y="246" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,monospace" font-size="9">100MHz</text>
+  <!-- Control panel -->
+  <circle cx="338" cy="126" r="14" fill="#27272A" stroke="#71717A" stroke-width="1.5"/>
+  <line x1="338" y1="126" x2="346" y2="118" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="376" cy="126" r="14" fill="#27272A" stroke="#71717A" stroke-width="1.5"/>
+  <line x1="376" y1="126" x2="376" y2="115" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="322" y="156" width="24" height="12" rx="3" fill="#F97316"/>
+  <rect x="356" y="156" width="24" height="12" rx="3" fill="#27272A" stroke="#52525B"/>
+  <rect x="322" y="178" width="24" height="12" rx="3" fill="#27272A" stroke="#52525B"/>
+  <rect x="356" y="178" width="24" height="12" rx="3" fill="#27272A" stroke="#52525B"/>
+  <!-- BNC jacks -->
+  <circle cx="338" cy="226" r="14" fill="#3F3F46" stroke="#A1A1AA" stroke-width="2"/>
+  <circle cx="338" cy="226" r="6" fill="#09090B" stroke="#F97316" stroke-width="2"/>
+  <circle cx="376" cy="226" r="14" fill="#3F3F46" stroke="#A1A1AA" stroke-width="2"/>
+  <circle cx="376" cy="226" r="6" fill="#09090B" stroke="#38BDF8" stroke-width="2"/>
+  <text x="240" y="316" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" letter-spacing="2">DUAL-CHANNEL 1GS/S · USB-C PD</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "voltcraft-store",
+  "private": true,
+  "version": "1.0.0",
+  "description": "VoltCraft — Modular E-Commerce Product Catalog for electronics, embedded hardware & developer gear.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

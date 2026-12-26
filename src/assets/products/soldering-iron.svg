@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+  <defs>
+    <pattern id="g9" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#27272A" stroke-width="0.8"/>
+    </pattern>
+    <radialGradient id="heat9" cx="76%" cy="32%" r="32%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="360" fill="#0B0B0E"/>
+  <rect width="480" height="360" fill="url(#g9)" opacity="0.6"/>
+  <circle cx="364" cy="116" r="110" fill="url(#heat9)"/>
+  <!-- Angled Soldering Iron -->
+  <g transform="rotate(-28 240 180)">
+    <!-- Handle -->
+    <rect x="66" y="160" width="194" height="36" rx="10" fill="#1F1F24" stroke="#52525B" stroke-width="2"/>
+    <!-- Grip knurling -->
+    <rect x="208" y="158" width="52" height="40" rx="6" fill="#27272A" stroke="#F97316" stroke-width="1.5"/>
+    <g stroke="#52525B" stroke-width="2">
+      <line x1="218" y1="162" x2="218" y2="194"/>
+      <line x1="228" y1="162" x2="228" y2="194"/>
+      <line x1="238" y1="162" x2="238" y2="194"/>
+      <line x1="248" y1="162" x2="248" y2="194"/>
+    </g>
+    <!-- Mini OLED readout -->
+    <rect x="114" y="169" width="68" height="18" rx="3" fill="#09090B" stroke="#3F3F46"/>
+    <text x="148" y="182" text-anchor="middle" fill="#F97316" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" font-weight="700">350°C</text>
+    <!-- Buttons -->
+    <circle cx="94" cy="178" r="5" fill="#F97316"/>
+    <circle cx="195" cy="178" r="4" fill="#A1A1AA"/>
+    <!-- Shaft -->
+    <rect x="260" y="170" width="104" height="16" rx="2" fill="#71717A" stroke="#A1A1AA" stroke-width="1"/>
+    <rect x="336" y="172" width="28" height="12" fill="#F97316" opacity="0.65"/>
+    <!-- Conical glowing tip -->
+    <polygon points="364,170 414,178 364,186" fill="#FDBA74"/>
+    <polygon points="390,174 414,178 390,182" fill="#F97316"/>
+    <!-- USB-C tail -->
+    <rect x="52" y="168" width="16" height="20" rx="3" fill="#52525B"/>
+  </g>
+  <text x="240" y="316" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace,SFMono-Regular,monospace" font-size="11" letter-spacing="2">USB-C PD 100W · 6-SEC HEATUP</text>
+</svg>

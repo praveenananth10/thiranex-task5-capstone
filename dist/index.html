@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('voltcraft_theme');
+          var theme = t === 'light' || t === 'dark' ? t : 'dark';
+          var meta = document.querySelector('meta[name="color-scheme"]');
+          if (meta) meta.setAttribute('content', theme);
+          document.documentElement.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <title>VoltCraft — Electronics, Embedded Hardware &amp; Developer Gear</title>
+    <meta
+      name="description"
+      content="VoltCraft is a curated electronics store for embedded hardware, microcontrollers, logic analyzers, GaN power supplies, and programmable developer gear."
+    />
+    <meta name="theme-color" content="#09090B" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VoltCraft — Electronics, Embedded Hardware &amp; Developer Gear" />
+    <meta
+      property="og:description"
+      content="Precision microcontrollers, test instrumentation, GaN bench power, and developer peripherals engineered for builders."
+    />
+    <meta property="og:site_name" content="VoltCraft" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="VoltCraft — Hardware &amp; Developer Gear" />
+    <meta
+      name="twitter:description"
+      content="Curated electronics, embedded dev kits, oscilloscopes, and mechanical developer gear."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "VoltCraft",
+        "description": "Electronics, embedded hardware, and developer gear store."
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/index-CAphmkYX.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DlgEIYov.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+    <div id="app" class="app-shell"></div>
+  </body>
+</html>
